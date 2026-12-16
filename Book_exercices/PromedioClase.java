@@ -14,7 +14,7 @@ public class PromedioClase {
 
         // fase de procesamiento
         // pide entrada y lee calificacion del usuario
-        System.out.print("Escriba la calificacion 0 -1 para terminar: ");
+        System.out.print("Escriba la calificacion o -1 para terminar: ");
         int calificacion = entrada.nextInt();
 
         // itera hasta recibir el valor centinela del usuario
@@ -25,22 +25,24 @@ public class PromedioClase {
                 // pide entrada y lee la siguiente calificacion del usuario
                 System.out.print("escriba la calificacion o -1 para terminar: ");
                 calificacion = entrada.nextInt();
-                
-                // fase de terminacion
-                // si el usuario introdujo al menos una calificacion
-                if (contadorCalificaciones != 0) {
-                    // usa numero con punto decimal para calcular promedio de calificaciones
-                    double promedio = (double) total / contadorCalificaciones;
-
-                    // muestra total y promedio (con dos digitos de precision)
-                    System.out.printf("%nEl total de las %d calificaciones introducidas es %d%n",
-                     contadorCalificaciones, total);
-                     System.out.printf("El promedio de la Clase es %.2f%n", promedio);
-                }
-                else // no se introdujeron calificaciones, por lo que se muestra el mensaje apropiado
-                    System.out.println("No se introdujeron calificaciones");
-            
         }
+                
+        // fase de terminacion
+        // si el usuario introdujo al menos una calificacion
+        if (contadorCalificaciones != 0) {
+            // usa numero con punto decimal para calcular promedio de calificaciones
+            double promedio = (double) total / contadorCalificaciones;
+
+            // muestra total y promedio (con dos digitos de precision)
+            System.out.printf("%nEl total de las %d calificaciones introducidas es %d%n",
+                contadorCalificaciones, total);
+                System.out.printf("El promedio de la Clase es %.2f%n", promedio);
+        }
+        else // no se introdujeron calificaciones, por lo que se muestra el mensaje apropiado
+            System.out.println("No se introdujeron calificaciones");
+            
+                
+        
 
     }
 
