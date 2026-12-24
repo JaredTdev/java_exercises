@@ -18,9 +18,19 @@ public class Analisis {
         // procesa 10 estudiantes, usando ciclo controlado por contador
         while (numEstudiantes <= 0) {
             System.out.println("Introduzca el resultado del examen(1 = aprobado, 2 = reprobado): ");
-            // recibe como entrada el siguiente resultado del examen
+            // recibe como entrada el siguiente resultado del examen.
             int resultado = entrada.nextInt();
+
+            // if...else anidado en la instruccion while
+            if (resultado == 1) {
+
+                aprobados = aprobados + 1;
+            } else
+                reprobados = reprobados + 1;
         }
+
+        // incrementa el numEstudiantes, para que el ciclo termine en un momento dado
+        numEstudiantes = numEstudiantes + 1;
     }
 
 }
