@@ -12,25 +12,31 @@ public class Analisis {
         // inicializacion de las variables en declaraciones
         int aprobados = 0;
         int reprobados = 0;
-        int numEstudiantes = 1;
+        int contadorEstudiantes = 1;
 
         
         // procesa 10 estudiantes, usando ciclo controlado por contador
-        while (numEstudiantes <= 0) {
-            System.out.println("Introduzca el resultado del examen(1 = aprobado, 2 = reprobado): ");
+        while (contadorEstudiantes <= 10) {
+            System.out.print("Introduzca el resultado del examen(1 = aprobado, 2 = reprobado): ");
             // recibe como entrada el siguiente resultado del examen.
             int resultado = entrada.nextInt();
-
             // if...else anidado en la instruccion while
-            if (resultado == 1) {
-
+            if (resultado == 1){
                 aprobados = aprobados + 1;
-            } else
+            }
+            else
                 reprobados = reprobados + 1;
+
+            // incrementa el numEstudiantes, para que el ciclo termine en un momento dado
+            contadorEstudiantes = contadorEstudiantes + 1;
         }
 
-        // incrementa el numEstudiantes, para que el ciclo termine en un momento dado
-        numEstudiantes = numEstudiantes + 1;
-    }
+        // fase de terminacion; prepara y muestra los resultados
+        System.out.printf("Aprobados: %d%nReprobados: %d%n", aprobados, reprobados);
 
+        // determina si mas de 8 estudiantes aprobaron
+        if (aprobados > 8) {
+            System.out.println("Bono para el instructor!");
+        }
+    }
 }
