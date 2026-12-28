@@ -17,7 +17,17 @@ public class EntradaPositivosPromedioE05 {
         // creamos un objeto escaner para leer lo que introducimos con el teclado.
         Scanner sc = new Scanner(System.in);
             System.out.println("Introduce un numero(Positivo): ");
+            // almacenamos en la variable num lo que introduzcamos con el teclado.
             num = sc.nextInt();
+
+            // el programa se va a ejecutar si el numero que se introdujo es mayor que 0.
+            while (num > 0) {
+
+                suma = suma + num;
+                cantidadNmeros++;
+
+                
+            }
     }
 
 }
