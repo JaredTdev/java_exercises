@@ -25,9 +25,16 @@ public class EntradaPositivosPromedioE05 {
 
                 suma = suma + num;
                 cantidadNmeros++;
+                System.out.println("Introduzca otro numero(positivo): ");
+                num = sc.nextInt();
 
-                
             }
+            if (cantidadNmeros == 0) {
+                System.out.println("No se puede calcular la media.");
+            }else
+                //media = (double)suma / cantidadNmeros; // se cambia temporalmente la variable suma a un tipo double para tener decimales
+                media = (double)suma / cantidadNmeros; // el resultado es entero sin redondear
+                System.out.println("La media es: " + media);
     }
 
 }
