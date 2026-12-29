@@ -10,7 +10,7 @@ public class BankingProgram {
         int choice;
 
         // DISPLAY MENU
-        while (isRunnig == true) {
+        while (isRunnig) {
         
             System.out.println("***********************");
             System.out.println("BANKING PROGRAM");
@@ -36,7 +36,7 @@ public class BankingProgram {
 
         
 
-        // showBalance()
+        
 
         // deposit()
 
@@ -45,8 +45,11 @@ public class BankingProgram {
         // EXIT MESSAGE
 
         scanner.close();
+    }
 
-
+    // showBalance()
+    static void showBalance(double balance){
+        System.out.printf("$%f", balance);
     }
     
 }
