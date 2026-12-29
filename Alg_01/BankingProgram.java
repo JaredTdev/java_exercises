@@ -23,6 +23,13 @@ public class BankingProgram {
         choice = scanner.nextInt();
 
         // GET AND PROCESS USERS CHOICE
+        switch (choice) {
+            case 1 -> System.out.println("SHOW BALANCE");
+            case 2 -> System.out.println("DEPOSIT");
+            case 3 -> System.out.println("WITHDRAW");
+            case 4 -> isRunnig = false;
+            default -> System.out.println("INVALID CHOICE");
+        }
 
         // showBalance()
 
