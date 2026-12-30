@@ -39,7 +39,26 @@ public class PromedioEnteros {
                 sumaNegativos += num; // sumaNegativos = sumaNegativos + num;
             }
             
+
+            k++; // para incrementar el valor de k.
         }
+
+        if (cantidadPositivos == 0) {
+            System.out.println("No se puede realizar el promedio.");
+        }
+        else {
+            promedioPositivos = sumaPositivos / cantidadPositivos;
+            System.out.println("El promedio de los positivos es: " + promedioPositivos);
+        }
+
+        if (cantidadNegativos == 0) {
+            System.out.println("No se puede realizar el promedio de los negativos.");
+        }
+        else {
+            promedioNegativos = sumaNegativos / cantidadNegativos;
+            System.out.println("El promedio de los negativos es: " + promedioNegativos);
+        }
+        System.out.println("La cantidad de ceros fue: " + cantidadCeros);
 
     }
 
